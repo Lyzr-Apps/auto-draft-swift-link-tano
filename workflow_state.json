@@ -1,0 +1,25 @@
+{
+  "agents": [
+    {
+      "agent_id": "6999579a7929f75fa2684e13",
+      "name": "Civil Drafting Agent",
+      "type": "file",
+      "model": "gemini-2.5-pro",
+      "provider": "google",
+      "temperature": 0.2,
+      "top_p": 1,
+      "file_output": true
+    }
+  ],
+  "workflow": {
+    "nodes": [
+      {"id": "input_node", "type": "Input", "label": "User Drawing Command", "nodeCategory": "input"},
+      {"id": "civil_drafting_agent", "type": "Agent", "label": "Civil Drafting Agent", "nodeCategory": "agent"},
+      {"id": "output_node", "type": "Output", "label": "DXF File Output", "nodeCategory": "end"}
+    ],
+    "edges": [
+      {"source": "input_node", "target": "civil_drafting_agent"},
+      {"source": "civil_drafting_agent", "target": "output_node"}
+    ]
+  }
+}

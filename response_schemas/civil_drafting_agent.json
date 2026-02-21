@@ -1,0 +1,58 @@
+{
+  "agent_name": "Civil Drafting Agent",
+  "agent_id": "6999579a7929f75fa2684e13",
+  "description": "Interprets natural language civil/structural engineering commands and generates AutoCAD-compatible DXF file output with proper layers, linetypes, dimensions, annotations, title blocks, and engineering standards compliance.",
+  "agent_type": "file",
+  "accessor": "json",
+  "has_module_outputs": true,
+  "auto_generated": true,
+  "response_schema": {
+    "specification_summary": "string",
+    "layer_breakdown": [
+      {
+        "layer_name": "string",
+        "color": "string",
+        "linetype": "string",
+        "purpose": "string"
+      }
+    ],
+    "drawing_notes": "string",
+    "element_count": "number",
+    "units": "string",
+    "drawing_title": "string"
+  },
+  "example_response": {
+    "specification_summary": "Simply supported steel beam W310x97, span 8000mm, with moment and shear diagrams. Drawn on S-BEAM layer with dimensions on S-DIMS and annotations on S-ANNO.",
+    "layer_breakdown": [
+      {
+        "layer_name": "S-BEAM",
+        "color": "1 (Red)",
+        "linetype": "CONTINUOUS",
+        "purpose": "Structural beam outlines and cross-sections"
+      },
+      {
+        "layer_name": "S-DIMS",
+        "color": "2 (Yellow)",
+        "linetype": "CONTINUOUS",
+        "purpose": "Dimension lines and text"
+      },
+      {
+        "layer_name": "S-ANNO",
+        "color": "7 (White)",
+        "linetype": "CONTINUOUS",
+        "purpose": "Annotations, notes, and labels"
+      }
+    ],
+    "drawing_notes": "Beam designed per AISC standards. Scale 1:50. All dimensions in millimeters.",
+    "element_count": 24,
+    "units": "metric",
+    "drawing_title": "Simply Supported Steel Beam - W310x97 - 8m Span"
+  },
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/generated_drawing.dxf"
+      }
+    ]
+  }
+}

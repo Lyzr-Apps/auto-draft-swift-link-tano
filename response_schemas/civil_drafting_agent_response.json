@@ -1,0 +1,46 @@
+{
+  "agent_name": "Civil Drafting Agent",
+  "agent_id": "6999579a7929f75fa2684e13",
+  "description": "Interprets natural language civil/structural engineering commands and generates AutoCAD-compatible DXF file output with proper layers, linetypes, dimensions, annotations, title blocks, and engineering standards compliance. Supports iterative refinement through conversational memory.",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "specification_summary": "string",
+    "layer_breakdown": [
+      {
+        "layer_name": "string",
+        "color": "string",
+        "linetype": "string",
+        "purpose": "string"
+      }
+    ],
+    "drawing_notes": "string",
+    "element_count": "number",
+    "units": "string",
+    "drawing_title": "string"
+  },
+  "example_response": {
+    "specification_summary": "Summary of the structural elements drawn with key parameters like dimensions, materials, and standards applied",
+    "layer_breakdown": [
+      {
+        "layer_name": "sample string",
+        "color": "sample string",
+        "linetype": "sample string",
+        "purpose": "sample string"
+      }
+    ],
+    "drawing_notes": "Any assumptions made, standards applied, or additional notes about the generated drawing",
+    "element_count": 0,
+    "units": "Units used in the drawing (metric or imperial)",
+    "drawing_title": "Title of the generated drawing"
+  },
+  "has_module_outputs": true,
+  "module_outputs_example": {
+    "artifact_files": [
+      {
+        "file_url": "https://example.com/file.pdf"
+      }
+    ]
+  }
+}
